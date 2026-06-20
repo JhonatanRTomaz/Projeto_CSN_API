@@ -1,0 +1,57 @@
+{
+  "info": {
+    "_postman_id": "078c601c-cbea-4b0a-a1a2-f7f907aa076c",
+    "name": "API PUBLICA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55955574",
+    "_collection_link": "https://go.postman.co/collection/55955574-078c601c-cbea-4b0a-a1a2-f7f907aa076c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "COLETA USERS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/users",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "COLETA DADOS POR ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://jsonplaceholder.typicode.com/posts?id=1",
+          "protocol": "https",
+          "host": [
+            "jsonplaceholder",
+            "typicode",
+            "com"
+          ],
+          "path": [
+            "posts"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

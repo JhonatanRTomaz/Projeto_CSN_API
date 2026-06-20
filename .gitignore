@@ -1,19 +1,75 @@
+# ============================================================
+# PYTHON
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
 # Virtual Environment
 venv/
+.venv/
+env/
 
-# Python Cache
-__pycache__/
-*.pyc
+# Build
+build/
+dist/
+*.egg-info/
 
-# Logs
-python/logs/*.log
+# Pytest
+.pytest_cache/
 
-# Resultado da execução
-python/resultado/*.xlsx
+# Coverage
+.coverage
+htmlcov/
 
-# VSCode
+# ============================================================
+# VARIÁVEIS DE AMBIENTE
+# ============================================================
+
+.env
+
+# ============================================================
+# LOGS E RESULTADOS
+# ============================================================
+
+python/logs/
+python/resultado/
+
+*.log
+*.xlsx
+
+# ============================================================
+# VSCODE
+# ============================================================
+
 .vscode/
 
-# Windows
+# ============================================================
+# UIPATH
+# ============================================================
+
+# Cache local do projeto
+uipath/**/.local/
+
+# Pacotes locais
+uipath/**/.nuget/
+
+# Cache temporário
+uipath/**/.cache/
+
+# Arquivos temporários
+uipath/**/*.tmp
+
+# Resultados gerados
+uipath/**/resultado/
+
+# Screenshots ou evidências temporárias
+uipath/**/screenshots/
+
+# ============================================================
+# WINDOWS
+# ============================================================
+
 Thumbs.db
 Desktop.ini
